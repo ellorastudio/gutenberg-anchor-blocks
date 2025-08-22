@@ -1,0 +1,14 @@
+= 1.0.0 =
+* Initial release
+* Toggle-based interface for link creation
+* Manual URL input with validation
+* Target window selection (same window, new window, parent frame, top frame)
+* Visual indicators for anchor blocks in editor
+* Security improvements with nonce verification
+* Capability checks for user permissions
+* Dynamic post URL functionality for archive loops
+* Frontend rendering optimization with PHP filters
+* Comprehensive error handling
+* Support for Groups, Rows, Columns, and Stack blocks
+* Responsive design for all device sizes
+* Performance optimizations with efficient asset loading
